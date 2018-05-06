@@ -1,1 +1,1 @@
-This is my sidebar
+[[Page One|Page One]]
